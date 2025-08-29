@@ -30,14 +30,21 @@ public class lab12 {
             System.out.println(c + " adalah angka terkecil");
         }
 
-        if (d>=c && d>=d && d>=e) {
+        if (d>=c && d>=b && d>=e) {
             System.out.println(d + " adalah angka terbesar");
         }
 
-        if (d<=c && d<=d && d<=e) {
+        if (d<=c && d<=b && d<=e) {
             System.out.println(d + " adalah angka terkecil");
         }
 
+        if (e>=b && e>=c && e>=d) {
+            System.out.println(d + " adalah angka terbesar");
+        }
+
+        if (e<=c && e<=d && e<=b) {
+            System.out.println(d + " adalah angka terkecil");
+        }
         a.close();
     }
 }
